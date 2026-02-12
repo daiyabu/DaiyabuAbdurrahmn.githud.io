@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  background-position: center;
+  background-repeat: 100px 100px;
+  animation-name: changeBackground;
+  animation-duration: 10s;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes changeBackground {
+  0% {
+    background-color: #f4f4f4;
+  }
+  25% {
+    background-color: darkgray;
+  }
+  50% {
+    background-color: gainsboro;
+  }
+  75%{
+    background-color: oldlace;
+  }
+  100%{
+    background-color: honeydew;
+  }
+  
+}
+header {
+  background: #111;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  margin: 10px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff9800;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #caa977;
+    color: #111;
+    /* transform: rotate(10px 10px 4px); */
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #111;
+}
+
+#skills ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+#skills li {
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  /* transform: rotate3d(10px 10px 4px); */
+}
+
+#skills li:hover {
+    background-color: beige;
+    color: #e3c6c6;
+}
+
+.project {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.project a {
+  color: #ff9800;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
